@@ -13,7 +13,7 @@ Zhejiang University
 
 </div>
 
-**PDE-JEPA learns predictive representations and physics-structured latent dynamics to forecast parametric PDEs from initial states and physical parameters.**
+**PDE-JEPA (PDEJEPA) learns predictive representations and physics-structured latent dynamics to forecast parametric PDEs from initial states and physical parameters.**
 
 [![PDE-JEPA framework](https://tanpig-x.github.io/PDE-JEPA/assets/method.svg?v=91ee3644ef99)](https://tanpig-x.github.io/PDE-JEPA/)
 
