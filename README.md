@@ -9,13 +9,13 @@ Zhejiang University
 
 [![arXiv](https://img.shields.io/badge/arXiv-2609.34715-b31b1b.svg)](https://arxiv.org/abs/2609.34715)
 [![Hugging Face Paper](https://img.shields.io/badge/🤗%20Hugging%20Face-Paper-yellow)](https://huggingface.co/papers/2609.34715)
-[![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://tanpig-x.github.io/PDE-JEPA/)
+[![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://tanpig-x.github.io/PDEJEPA/)
 
 </div>
 
 **PDE-JEPA (PDEJEPA) learns predictive representations and physics-structured latent dynamics to forecast parametric PDEs from initial states and physical parameters.**
 
-[![PDE-JEPA framework](https://tanpig-x.github.io/PDE-JEPA/assets/method.svg?v=91ee3644ef99)](https://tanpig-x.github.io/PDE-JEPA/)
+[![PDE-JEPA framework](https://tanpig-x.github.io/PDEJEPA/assets/method.svg?v=91ee3644ef99)](https://tanpig-x.github.io/PDEJEPA/)
 
 ## TODO
 
@@ -49,8 +49,8 @@ Requires **Python 3.10+** and **PyTorch 2.4+**. The supplied training configurat
 conda create -n pde-jepa python=3.12 -y
 conda activate pde-jepa
 
-git clone --depth 1 https://github.com/Tanpig-X/PDE-JEPA.git
-cd PDE-JEPA
+git clone --depth 1 https://github.com/Tanpig-X/PDEJEPA.git
+cd PDEJEPA
 python -m pip install -e .
 ```
 
@@ -72,7 +72,7 @@ To fetch the website files from an existing clone:
 git submodule update --init --depth 1 docs
 ```
 
-The website remains at [tanpig-x.github.io/PDE-JEPA](https://tanpig-x.github.io/PDE-JEPA/).
+The website is available at [tanpig-x.github.io/PDEJEPA](https://tanpig-x.github.io/PDEJEPA/).
 GitHub Pages builds it from this repository's `main` branch and `/docs` folder.
 After changing the website, push its commit to the submodule repository, then
 commit and push the updated `docs` reference here to publish it. See the
